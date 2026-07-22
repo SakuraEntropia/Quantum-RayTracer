@@ -1,0 +1,18 @@
+# Paralith-Q v2.0 依赖
+#
+# 安装: pip install -r requirements.txt
+
+# 量子计算
+qiskit>=2.0
+qiskit-aer>=0.15
+
+# GPU 加速经典计算
+taichi>=1.7
+
+# 网格处理
+trimesh>=4.0
+numpy>=1.24
+
+# 图像 I/O
+imageio>=2.31
+scipy>=1.10
